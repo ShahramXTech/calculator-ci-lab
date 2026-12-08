@@ -1,6 +1,6 @@
 def add(a, b):
-    """Return the sum of a and b."""
-    return a + b
+    """Return the sum of a and b (rounded to avoid float errors)."""
+    return round(a + b, 10)
 
 
 def subtract(a, b):
